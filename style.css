@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 45px;
+}
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+#data-table {
+  min-width: 500px;
+}
+.header-row, .row-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr;
+  padding: 10px;
+  gap: 10px;
+}
+.header-row {
+  background: #73e6ae;
+  font-weight: bold;
+  border-bottom: 1px solid #ccc;
+}
+.pagination {
+  display: flex;
+  gap: 5px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.pagination button {
+  padding: 6px 12px;
+  border: 1px solid #999;
+  background: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+.pagination button.active {
+  background: #10e77f;
+  color: white;
+}
+@media (max-width: 768px) {
+  #data-table {
+    min-width: 600px;
+  }
+}
